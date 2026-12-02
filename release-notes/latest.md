@@ -18,4 +18,8 @@
   a value of 10.
 - Fixed projects using SV Achievements showing unsaved changes when
   opened, evne though no changes have been made.
+- Added class names prepended with underscores to all scripts for
+  autoloads or scenes that should not be instanced by themselves. This
+  is a nice compromise that allows you to still access them in a
+  type-safe way.
 
