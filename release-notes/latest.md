@@ -16,4 +16,6 @@
   for use when automatically generating a list of achievement objectives.
 - Fix achievement UI progress bar proportion filled being limited to
   a value of 10.
+- Fixed projects using SV Achievements showing unsaved changes when
+  opened, evne though no changes have been made.
 
