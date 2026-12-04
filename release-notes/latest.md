@@ -1,4 +1,3 @@
-- Improve UI Scale handling when Manage Resolution is off.
 - `AchievementService` now has properties for reading and updating
   certain sync-related settings. These are read from project settings
   on startup, and will be used instead of project settings from then
