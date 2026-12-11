@@ -26,7 +26,7 @@ jobs:
         uses: "./.github/actions/install-godot"
         with:
           version: ${{ env.GODOT_VERSION }}-${{ env.GODOT_STREAM }}
-          sha_256: ${{ GODOT_LINUX_X86_64_SHA_256 }}
+          sha_256: ${{ env.GODOT_LINUX_X86_64_SHA_256 }}
           platform: "linux.x86_64"
       - name: Install Export Templates
         uses: "./.github/actions/install-export-templates"
