@@ -5,7 +5,7 @@ Achievements framework and related UI elements for the Godot Engine.
 ![Screnshot of an achievement list UI](readme_screenshot_menu.png)
 
 ## Dependencies
-Requires [Godot 4.7](https://godotengine.org/download/4.x)
+Requires [Godot 4.8](https://godotengine.org/download/4.x)
 
 ## Installation
 - Download the archive `sv-achievements-addon-vX.X.X.zip` from the
